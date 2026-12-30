@@ -1,4 +1,4 @@
-# Texas Instruments CC2755P10 LaunchPad · Zephyr
+# Texas Instruments CC2755P10 LaunchPad · EM•Script
 
 - INHERITS [Texas Instruments LP-EM-CC2755P10](../elements/texas-instruments/lp-em-cc2755p10.md)
 
