@@ -12,11 +12,11 @@
 - Controller TX-power configuration: 0 dBm
 - EM2 debugging: disabled with `SL_POWER_MANAGER_INIT_EMU_EM2_DEBUG_ENABLE=0`
 
-## BlueJoule-GATT 26.11 baseline
+## Historical build provenance
 
-- Ordinary GATT; security and automatic PHY/data-length updates disabled
-- Serial console and logging disabled
 - [Platform configuration and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/sil-efr32xg22e)
 - [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral)
+
+The linked ordinary GATT baseline used disabled security, automatic PHY/data-length updates, serial console and logging. These are historical workload-specific settings, not shared platform requirements.
 
 The checked-in frozen manifest records module revisions in addition to the Zephyr commit. This is the Foundation's tested baseline, open to vendor improvements; it does not imply vendor endorsement. Release-time report generation should use the matching PEDS and benchmark revisions. Capture-specific provenance remains authoritative for historical results.
