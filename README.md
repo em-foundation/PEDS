@@ -62,3 +62,9 @@ Git history preserves changes over time. If stronger versioning is needed later,
 ## Status
 
 This repository is being populated incrementally. Its structure and declaration conventions will evolve from actual platform use rather than from a pre-defined taxonomy.
+
+## Release coordination
+
+PEDS releases are coordinated with the benchmark repositories that consume these declarations. See [CHANGELOG.md](CHANGELOG.md) for release history. Include evidence for board identity, stack/tool revisions, and power-relevant settings; distinguish configuration from measured behavior. Preserve stable declaration identities and older capture provenance.
+
+Before publishing capture reports, select the intended PEDS checkout or revision and EM•Scope version. Regenerate ABOUT metadata as needed using `emscope pack -a --peds-dir <directory>` or `--peds-ref <ref>`. Matching release labels aid coordination but do not enforce checkout compatibility.
