@@ -14,8 +14,8 @@
 
 ## Historical build provenance
 
-- [Platform configuration and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/sil-efr32xg22e)
-- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral)
+- [Platform configuration and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/sil-efr32xg22e)
+- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral)
 
 The linked ordinary GATT baseline used disabled security, automatic PHY/data-length updates, serial console and logging. These are historical workload-specific settings, not shared platform requirements.
 

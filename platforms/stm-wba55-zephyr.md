@@ -18,8 +18,8 @@
 - Fixed 30 ms advertising interval through the platform support wrapper
 - Connected standby enabled; wakeup allowance 500 microseconds
 - Device-tree overlay permits RAM-retaining standby
-- [Platform configuration, support source and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/stm-wba55)
-- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral)
+- [Platform configuration, support source and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/stm-wba55)
+- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral)
 
 The baseline includes linker wrappers around ST controller/power-management integration. These are revision-dependent and are part of the platform configuration, not changes to the GATT transaction. Long powered-up intervals around exchanges remain unexplained. This is a best-effort Foundation baseline for vendor improvement, not vendor endorsement or an optimized lower bound.
 
